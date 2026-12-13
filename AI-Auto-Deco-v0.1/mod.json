@@ -1,0 +1,9 @@
+{
+  "geode": "6.0.0",
+  "gd": { "win": "2.2091" },
+  "id": "privat.ai-auto-deco",
+  "name": "AI Auto Deco",
+  "version": "v0.1.0",
+  "developer": "privat",
+  "description": "Testversion: Glow an freien Blockkanten."
+}
